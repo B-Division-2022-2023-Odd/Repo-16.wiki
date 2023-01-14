@@ -1,0 +1,7 @@
+Assign weights to the objectives
+|Objectives|Weights|
+|Safety|5|
+|Easy of use|9|
+|Portability|8|
+|Use of standard parts|6|
+|Cost|7|
