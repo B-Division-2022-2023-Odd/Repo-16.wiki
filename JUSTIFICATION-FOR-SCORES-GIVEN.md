@@ -5,7 +5,7 @@
 Task 3 : Justification for the scores given |  
 -- | --
 Design No. | Objective | Score Allocated | Justification for the Score |   |   |  
-1 | Safety | 16 | As it is foot operated safety becomes priority. |   |   |  
+ Safety| 1 | 16 | As it is foot operated safety becomes priority. |   |   |  
 Ease of Use | 9 | As it is not automatic, priority to make it easier to use is given |   |   |  
 Portability | 0 | Apparatus becomes too big, so portability is given less priority |   |   |  
 Use of Standard Parts | 6 | To make it safer to use, use of standard parts is important |   |   |  
