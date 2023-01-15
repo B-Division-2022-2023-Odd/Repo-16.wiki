@@ -1,23 +1,23 @@
  Justification for the scores given
 --
 |Design No.| Objective | Score Allocated | Justification for the Score |
-|1 |Safety | (++) | As it is foot operated safety becomes priority. |
-||Ease of Use |(+)  | As it is not automatic, priority to make it easier to use is given | 
-||Portability | (-) | Apparatus becomes too big, so portability is given less priority |
-||Use of Standard Parts |(+ )| To make it safer to use, use of standard parts is important |
+|1 |Safety | (-) | As it is not manually operated, safety does not become a priority |
+||Ease of Use |(++)  | The bot is semiautomatic therefore it is much easier to use than an instrument | 
+||Portability | (--) | stability is one of the bot's objective therefore portability is not a priority |
+||Use of Standard Parts |(+)| To make it safer to use, use of standard parts is important |
 ||Cost | (+) | As standard parts are used priority to reduce cost is less |
 |2|  Safety | (0 )| Kept as dartum | 
 ||Ease of Use |(0)| Kept as dartum |  
 ||Portability |(0) | Kept as dartum | 
 ||Use of Standard Parts | (0) | Kept as dartum | 
 ||Cost |(0) | Kept as dartum |
-|3|  Safety | (++) | As it only needs to be reloaded by pulling on cord safety is a less priority | 
-||Ease of Use |(+) | It is finger triggered so it is easier to use |
-||Portability |(-) | Heavy materials to crush can make it difficult to carry |
+|3|  Safety | (--) | As it is not manually operated, safety does not become a priority | 
+||Ease of Use |(+) | It is finger triggered so it is easier to use, hence becomes a priority |
+||Portability |(+) | stability is one of the bot's objective therefore portability is not a priority |
 ||Use of Standard Parts | (++)| To make it easier to use standard parts have to be used |
-||Cost |(-)| Cost is given less priority to make it easier to use |
-|4| Safety | (+) | It includes lever system, user can use it safely |
-||Ease of Use | (-) | The lever action crushes can, so it is easier to use | 
-||Portability | (++)| The use of lever system makes it difficult to carry, so less priority to portability |
+||Cost |(-)| Cost is given less priority to make it affordable |
+|4| Safety | (-) | As it is not manually operated, safety does not become a priority |
+||Ease of Use | (+) |  The bot is semiautomatic therefore it is much easier to use than an instrument, hencen becomes a priority | 
+||Portability | (-)| stability is one of the bot's objective therefore portability is not a priority |
 ||Use of Standard Parts | (-) | It does not require standard parts because simple mechanism is used |
-||Cost | (++)| There are less components therefore reducing cost is not a priority |
+||Cost | (--)| There are less components therefore reducing cost is not a priority |
