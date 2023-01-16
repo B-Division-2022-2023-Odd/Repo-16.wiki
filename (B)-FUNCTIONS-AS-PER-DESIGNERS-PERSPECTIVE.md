@@ -2,6 +2,7 @@
 <body>
 
 
+Functions from Designer perspective 
   |  
 |----|------|
 Functions from Designer perspective | 
